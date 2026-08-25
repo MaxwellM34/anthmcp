@@ -1,3 +1,4 @@
+from pydantic import Field
 from mcp.server.fastmcp import FastMCP
 
 mcp = FastMCP("DocumentMCP", log_level="ERROR")
@@ -48,4 +49,4 @@ def edit_document(
 
 
 if __name__ == "__main__":
-    mcp.run(transport="stdio"):
+    mcp.run(transport="stdio")
